@@ -1,7 +1,8 @@
 # Mobile Shop POS — User Guide
 
 This guide is for the people who run the shop: the owner, the cashiers and the technician.
-It follows the order of a working day. Pictures are from version 1.0.1.
+It follows the order of a working day. This guide matches version 1.1.0. The pictures were taken
+on 1.0.1 in a Pakistan shop; a UK shop looks the same with the words in the table in section 1.
 
 Contents
 
@@ -33,7 +34,7 @@ Contents
 ![Setup wizard](guide/setup.png)
 
 - **Shop details** — the shop name, phone and address go on every receipt and slip. Pick the
-  currency and the default phone warranty (365 days unless you change it). The receipt footer
+  **country** (Pakistan or United Kingdom, see below), the currency and the default phone warranty (365 days unless you change it). The receipt footer
   is the line printed under every receipt.
 - **Admin account** — your name and a 4-digit PIN. This is the owner login; keep the PIN to
   yourself.
@@ -43,6 +44,23 @@ Contents
 - **Google backup** — optional, can be done later.
 
 Everything typed here can be changed later in **Settings**.
+
+### Shops in the United Kingdom
+
+Pick **United Kingdom** as the country and the app works the UK way; the rest of this guide
+still applies, with these words swapped:
+
+| In Pakistan | In the UK |
+|---|---|
+| Rs 45,000 | £450 |
+| CNIC (13 digits) | Photo ID number: passport or driving licence, 6 to 20 letters and digits |
+| CNIC copy | ID copy |
+| PTA status: PTA approved, Non-PTA, Factory unlocked, JV | Network status: Unlocked, Network locked |
+| Notes counted at closing: 5000, 1000, 500, 100, 50, 20, 10 | £50, £20, £10, £5, then coins as one total |
+| Default khata limit Rs 20,000 | £500 |
+
+The ID is masked everywhere except the Buy screen, the register and the buying slip, the same as
+a CNIC. VAT is not on receipts yet; tell us if the shop is VAT-registered.
 
 ## 2. Signing in and who can do what
 
@@ -331,7 +349,8 @@ due, phones in stock and open repairs.
 
 Admin only.
 
-- **Shop details** — name, phone, address, currency.
+- **Shop details** — name, phone, address, country, currency. Changing the country also changes
+  the currency, the status list and the khata limit, unless you have changed them yourself.
 - **Sales rules** — the cashier discount limit, the default khata limit, the return window, the
   warranty days for phones and accessories, the **PTA status list** shown on every phone and
   receipt, and whether split payments are allowed.
